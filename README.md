@@ -1,34 +1,34 @@
-<p align="center"><img src="assets/profile-banner.svg" alt="Abdurakhman Kasymov — Building Sorevis" width="100%" /></p>
+<p align="center"><img src="assets/profile-banner.svg" alt="AKASYMOV in a voxel-built world" width="100%" /></p>
 
 <p align="center">
-  <a href="https://sorevis.com"><img src="https://img.shields.io/badge/Sorevis-1d7755?style=for-the-badge" alt="Sorevis" /></a>
-  <a href="https://akasymov.com"><img src="https://img.shields.io/badge/Portfolio-242a25?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://t.me/itskasy"><img src="https://img.shields.io/badge/Telegram-242a25?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://sorevis.com">Sorevis</a> &nbsp;·&nbsp;
+  <a href="https://akasymov.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://t.me/itskasy">Telegram</a>
 </p>
+
+## <img src="assets/heading-about.svg" alt="About" height="28" />
 
 <table>
   <tr>
-    <td width="54%" valign="middle">
-      <h3>About</h3>
-      <p>I build web and mobile products from backend systems and data flows through to user-facing experiences. Currently building <a href="https://sorevis.com"><strong>Sorevis</strong></a>, a platform for service businesses with online booking and operational tools.</p>
-      <h3>Engineering focus</h3>
-      <p>API and domain design · asynchronous workflows · integrations · cross-platform delivery</p>
+    <td width="55%" valign="middle">
+      <p>I build web and mobile products from their domain models and APIs through to the interfaces people use. Currently building <a href="https://sorevis.com"><strong>Sorevis</strong></a>, a platform for service businesses.</p>
+      <p><strong>Engineering focus</strong><br />API and domain design · asynchronous workflows · integrations · cross-platform delivery</p>
     </td>
-    <td width="46%" valign="middle" align="center">
-      <img src="assets/product-map.svg" alt="Sorevis product surfaces: web, mobile, operations" width="100%" />
+    <td width="45%" valign="middle">
+      <img src="assets/product-map.svg" alt="Sorevis system map: API, web, mobile and operations" width="100%" />
     </td>
   </tr>
 </table>
 
-## Core stack
+## <img src="assets/heading-builds.svg" alt="Build log" height="28" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-111111?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-</p>
+### Sorevis
+A web and mobile platform for service businesses, connecting online booking with day-to-day operational workflows.
+
+## <img src="assets/heading-stack.svg" alt="Stack" height="28" />
+
+| Area | Technologies |
+|:--|:--|
+| Backend & data | TypeScript · NestJS · PostgreSQL · Redis |
+| Web | React · Next.js |
+| Mobile | React Native · Expo |
