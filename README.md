@@ -43,7 +43,7 @@
 
 <details>
   <summary><img src="./assets/summary-invitebloom.svg?v=20261221-1" width="100%" alt="InviteBloom: live product. Invitations with RSVP via web and a Telegram mini app. Expand for field notes."></summary>
-  <p align="center"><a href="https://github.com/ahksm/invitation"><img src="./assets/project-invitebloom.svg?v=20261221-1" width="100%" alt="InviteBloom is a template invitation platform: one shared link or a personal link per guest with RSVP answers. Telegram bot and mini app, SMS to guests, online payments, Russian, Uzbek and English, and an owner admin panel. Stack: TypeScript, Fastify, PostgreSQL, grammY."></a></p>
+  <p align="center"><a href="https://invitebloom.tech/"><img src="./assets/project-invitebloom.svg?v=20261221-1" width="100%" alt="Open invitebloom.tech. InviteBloom is a template invitation platform: one shared link or a personal link per guest with RSVP answers. Telegram bot and mini app, SMS to guests, online payments, Russian, Uzbek and English, and an owner admin panel. Stack: TypeScript, Fastify, PostgreSQL, grammY."></a></p>
 </details>
 
 
