@@ -21,7 +21,7 @@
 <h2 id="about"><img src="./assets/section-about.svg" alt="Player journal"></h2>
 
 
-<p align="center"><img src="./assets/player-journal.svg?v=20261216-1" width="100%" alt="I build products where business rules meet daily workflows. My work spans domain models, APIs, web and mobile surfaces, integrations, and the practical details of shipping software. Based in Tashkent, Uzbekistan. Currently building Sorevis."></p>
+<p align="center"><img src="./assets/player-journal.svg?v=20261221-1" width="100%" alt="AI-first full-stack developer. I ship products end to end: LLM features, Telegram bots, APIs, web and mobile apps, servers and deployment. Based in Tashkent, Uzbekistan. Currently building Sorevis."></p>
 
 
 <h2 id="projects"><img src="./assets/section-projects.svg" alt="Worlds built"></h2>
@@ -35,8 +35,14 @@
 
 
 <details>
-  <summary><img src="./assets/summary-portfolio.svg?v=20261216-1" width="100%" alt="Playable 3D portfolio: explore projects as places, books, portals and hidden rooms. Expand for field notes."></summary>
-  <p align="center"><a href="https://akasymov.com/"><img src="./assets/project-portfolio.svg?v=20261216-1" width="100%" alt="A playable Minecraft-styled world built with Three.js. Floating islands lead to project, about, skills and contact areas. Lecterns open book-like panels, a portal changes dimension, and a lever reveals a hidden vault. Stack: Three.js, WebGL, custom voxel UI and interactions."></a></p>
+  <summary><img src="./assets/summary-portfolio.svg?v=20261221-1" width="100%" alt="Playable 3D portfolio: a winter island town with AI villagers to meet. Expand for field notes."></summary>
+  <p align="center"><a href="https://akasymov.com/"><img src="./assets/project-portfolio.svg?v=20261221-1" width="100%" alt="A walkable winter island town built with Three.js as my portfolio. Every project is a house and every job a stop on a mine ride. AI villagers chat through a local LLM with Workers AI as fallback; there is an AI builder, a cinema and a music room, in English and Russian. Stack: Three.js, Cloudflare Workers, Ollama, plain ES modules with no framework."></a></p>
+</details>
+
+
+<details>
+  <summary><img src="./assets/summary-invitebloom.svg?v=20261221-1" width="100%" alt="InviteBloom: live product. Invitations with RSVP via web and a Telegram mini app. Expand for field notes."></summary>
+  <p align="center"><a href="https://github.com/ahksm/invitation"><img src="./assets/project-invitebloom.svg?v=20261221-1" width="100%" alt="InviteBloom is a template invitation platform: one shared link or a personal link per guest with RSVP answers. Telegram bot and mini app, SMS to guests, online payments, Russian, Uzbek and English, and an owner admin panel. Stack: TypeScript, Fastify, PostgreSQL, grammY."></a></p>
 </details>
 
 
@@ -49,7 +55,7 @@
 <h2 id="stack"><img src="./assets/section-stack.svg" alt="Crafting table"></h2>
 
 
-<p align="center"><img src="./assets/engineering-kit.svg" width="100%" alt="Engineering kit: backend and data with TypeScript, NestJS, PostgreSQL and Redis; web and interactive work with React, Next.js, Vite, Three.js and WebGL; mobile with React Native, Expo and Swift; deployment with Linux, Docker, Caddy, Cloudflare and VPS infrastructure."></p>
+<p align="center"><img src="./assets/engineering-kit.svg?v=20261221-1" width="100%" alt="Engineering kit: backend and data with TypeScript, NestJS, PostgreSQL and Redis; web and interactive work with React, Next.js, Vite, Three.js and WebGL; mobile with React Native, Expo and Swift; AI and deployment with LLM APIs, Ollama, Telegram bots, Docker, Cloudflare and VPS infrastructure."></p>
 
 
 <h2 id="activity"><img src="./assets/section-activity.svg" alt="World activity"></h2>
