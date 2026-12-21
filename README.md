@@ -35,8 +35,9 @@
 
 
 <details>
-  <summary><img src="./assets/summary-portfolio.svg?v=20261221-1" width="100%" alt="Playable 3D portfolio: a winter island town with AI villagers to meet. Expand for field notes."></summary>
-  <p align="center"><a href="https://akasymov.com/"><img src="./assets/project-portfolio.svg?v=20261221-1" width="100%" alt="A walkable winter island town built with Three.js as my portfolio. Every project is a house and every job a stop on a mine ride. AI villagers chat through a local LLM with Workers AI as fallback; there is an AI builder, a cinema and a music room, in English and Russian. Stack: Three.js, Cloudflare Workers, Ollama, plain ES modules with no framework."></a></p>
+  <summary><img src="./assets/summary-portfolio.svg?v=20261221-1" width="100%" alt="akasymov.com, a playable 3D portfolio: projects as houses, AI villagers and games. Expand for field notes."></summary>
+  <p align="center"><a href="https://akasymov.com/"><img src="./assets/link-world.svg" height="50" alt="Enter the world"></a></p>
+  <p align="center"><img src="./assets/project-portfolio.svg?v=20261221-1" width="100%" alt="A Minecraft-style island you explore in a browser. Each project is a house, the jobs are a mine ride and the contacts wait in a tower. Villagers chat with AI, a lectern paints pictures, and a plot builds what you describe. Also parkour, a cinema and a music room, in English and Russian. Stack: Three.js, Cloudflare Workers, D1 and Workers AI."></p>
 </details>
 
 
@@ -49,6 +50,12 @@
 <details>
   <summary><img src="./assets/summary-genesis.svg?v=20261216-1" width="100%" alt="Genesis: Rust and deterministic simulation. A reproducible world for studying how groups adapt. Expand for field notes."></summary>
   <p align="center"><a href="https://github.com/ahksm/genesis"><img src="./assets/project-genesis.svg?v=20261216-1" width="100%" alt="Genesis is a deterministic simulation of human groups learning to survive in a changing world. It models geography, weather, plants, disease, life cycles and events; includes a log and hash chain, snapshot recovery, experiments and a pixel-art browser view. Built in Rust."></a></p>
+</details>
+
+
+<details>
+  <summary><img src="./assets/summary-more.svg?v=20261221-1" width="100%" alt="More worlds: six work and side projects, Ayalito ERP, Anilay, Montix, IronLab, smari and Kartext. Expand for field notes."></summary>
+  <p align="center"><a href="https://akasymov.com/en/simple/"><img src="./assets/more-worlds.svg?v=20261221-1" width="100%" alt="Ayalito ERP: an ERP for a network of coffee machines. Anilay: the Go backend of an anime community. Montix: the frontend of an AI image and video studio. IronLab: an agency CRM with a Telegram bot and Mini App. smari: a Telegram bot that sends back the video from a link. Kartext: AI listings for Uzum sellers, on hold. Click for the full list on akasymov.com."></a></p>
 </details>
 
 
