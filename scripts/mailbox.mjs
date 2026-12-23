@@ -7,8 +7,8 @@ const PORTRAIT = [ // a photo of me: 22 x 24
   "......................", "......hhhhhhhhh.......", "....hhhhhhhhhhhhh.....", "...hhhhhhhhhhhhhhh....", "...hhhhhhhhhhhhhhh....", "..hhhhssssshhshhhhh...", "..hhhsssssssssshhhh...", "..hhssssssssssssshh...", "..hssbbbsssbbbssssh...", "...sssssssssssssss....", "..ssswesssswessssss...", "..ssswesssswessssss...", "...sssssssssssssss....", "...ssssssSSsssssss....", "...sssssssssssssss....", "....ssssmmmmmssss.....", "....sssssmmmssss......", ".....ssssssssss.......", "......ssssssss........", "....ccSsssssSccc......", "..ccccccSSScccccccc...", ".cccccccccccccccccccc.", "cccccCcccccccccCcccccc", "cccccCcccccccccCcccccc"
 ];
 const LAYOUT = {
-  wide: { W: 320, H: 97, scale: 3.2, fit: [1692, 512], lines: [["Full-stack engineer.", 15, 27, INK, 2], ["Open to offers.", 15, 45, RED, 2], ["Tashkent, UTC+5. Uzbek, Russian, English.", 15, 66, "#6b5a3c", 1]], photo: [272, 25], take: [15, 82] },
-  phone: { W: 200, H: 140, scale: 2, lines: [["Full-stack", 11, 28, INK, 2], ["engineer.", 11, 45, INK, 2], ["Open to offers.", 11, 65, RED, 2], ["Tashkent, UTC+5.", 11, 88, "#6b5a3c", 1], ["Uzbek, Russian, English.", 11, 99, "#6b5a3c", 1]], photo: [158, 27], take: [11, 118] }
+  wide: { W: 320, H: 97, scale: 3.2, fit: [1692, 512], lines: [["Full-stack engineer.", 15, 27, INK, 2], ["Open to offers.", 15, 45, RED, 2], ["Tashkent, UTC+5. Uzbek, Russian, English.", 15, 66, "#6b5a3c", 1]], photo: [272, 25], take: [15, 82, "The tabs below work. Take one."] },
+  phone: { W: 200, H: 140, scale: 2, lines: [["Full-stack", 11, 28, INK, 2], ["engineer.", 11, 45, INK, 2], ["Open to offers.", 11, 65, RED, 2], ["Tashkent, UTC+5.", 11, 88, "#6b5a3c", 1], ["Uzbek, Russian, English.", 11, 99, "#6b5a3c", 1]], photo: [158, 27], take: [11, 118, "The tabs work. Take one."] }
 };
 
 /** The flyer. Its lower edge is cut into tabs, and the tabs are the next six pictures: 2 % of the width is left free on both sides. */
@@ -24,7 +24,7 @@ export function flyer(layout = "wide") {
   for (const [t, x, y, c, s] of lines) L.text(x, y, t, c, s);
   // the photo, held with tape
   L.rect(fx - 1, fy - 1, 34, 36, "#c9b382").rect(fx - 2, fy - 2, 34, 36, "#ffffff").rect(fx, fy, 30, 27, "#8fc7b8").rect(fx, fy + 20, 30, 7, "#7ab3a5"); L.sprite(fx + 4, fy + 3, PORTRAIT, { h: "#2a211f", s: "#e0ab83", S: "#c98f68", b: "#2a211f", w: "#ffffff", e: C.ink, m: "#a8503c", c: "#3f6fb5", C: "#2c4f86" }).rect(fx + 10, fy - 4, 10, 4, "#e8d9a8").hline(fx + 10, fy - 1, 10, "#cfbd84");
-  L.text(take[0], take[1], "Tabs below work. Take one.", "#a8803c"); { const ax = take[0] + textWidth("Tabs below work. Take one.") + 6; for (let k = 0; k < (layout === "wide" ? 3 : 1); k++) L.sprite(ax + k * 9, take[1] + 1, ["..#..", "..#..", "#.#.#", ".###.", "..#.."], { "#": RED }); }
+  L.text(take[0], take[1], take[2], "#a8803c"); { const ax = take[0] + textWidth(take[2]) + 6; for (let k = 0; k < (layout === "wide" ? 3 : 1); k++) L.sprite(ax + k * 9, take[1] + 1, ["..#..", "..#..", "#.#.#", ".###.", "..#.."], { "#": RED }); }
   // a letter that goes in, and the flag
   const M = new Pen(W, H); M.rect(sx + 28, 1, 24, 11, "#ffffff").rect(sx + 28, 1, 24, 1, "#d5dbe4").line(sx + 28, 1, sx + 39, 7, "#b9c4d6").line(sx + 51, 1, sx + 40, 7, "#b9c4d6").rect(sx + 47, 9, 3, 2, "#c8392e");
   const F = new Pen(W, H), px = W - 24; F.vline(px, 4, 13, C.steelL).vline(px + 1, 4, 13, C.steelD).rect(px + 2, 4, 10, 6, "#ff5a4c").hline(px + 2, 9, 10, "#b23a20"); const D = new Pen(W, H); D.hline(px - 11, 15, 12, C.steelL).hline(px - 11, 16, 12, C.steelD).rect(px - 11, 9, 6, 6, "#ff5a4c").hline(px - 11, 14, 6, "#b23a20");

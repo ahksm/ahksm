@@ -68,9 +68,9 @@ function snowfall(w, h, flake, dim, seed) {
 
 /** The caption bar: the place on the left, a live number on the right. */
 export function statusBar(L, w, y, left, right, p) {
-  L.rect(0, y, w, 10, p.bar);
-  L.text(4, y + 1, left, p.barText);
-  if (right) L.text(w - 4 - textWidth(right), y + 1, right, p.barText);
+  L.rect(0, y, w, 12, p.bar);
+  L.text(5, y + 2, left, p.barText);
+  if (right) L.text(w - 5 - textWidth(right), y + 2, right, p.barText);
 }
 
 function pine(L, x, base, h, p, r) {
@@ -104,7 +104,7 @@ const ICONS = {
 
 /** A street of four shops that all run on Sorevis: home visits, online lessons, group classes, orders. */
 export function market(theme) {
-  const p = PAL[theme], W = 256, H = 100, GROUND = 80, BAR = 90, night = theme === "night";
+  const p = PAL[theme], W = 256, H = 102, GROUND = 80, BAR = 90, night = theme === "night";
   const r = rng(21);
   const bg = new Layer(W, H), fg = new Layer(W, H), ui = new Layer(W, H), plane = new Layer(14, 8), walker = new Layer(8, 12);
   const bubbles = [new Layer(W, H), new Layer(W, H), new Layer(W, H), new Layer(W, H)];
@@ -170,7 +170,7 @@ export function market(theme) {
     if (i === 3) { fg.rect(x + 35, 68, 10, 6, "#f3d6dc").hline(x + 35, 68, 10, "#fff6f0").rect(x + 39, 66, 1, 2, "#ffd27a").rect(x + 41, 66, 1, 2, "#ffd27a").rect(x + 8, 70, 8, 4, "#c9a26b").rect(x + 9, 66, 6, 4, "#d9b47e"); }
     if (night) glows.push([x + 27, 66, 26, "#ffcf86"]);
     // the notification bubble over the roof
-    const bw2 = textWidth(s.bubble) + 6, bx2 = x + Math.round((w - bw2) / 2), B = bubbles[i];
+    const bw2 = textWidth(s.bubble) + 6, bx2 = Math.min(x + Math.round((w - bw2) / 2), 248 - bw2), B = bubbles[i];
     B.rect(bx2 + 1, 28, bw2 - 2, 9, "#ffffff").rect(bx2, 29, bw2, 7, "#ffffff").rect(bx2 + Math.round(bw2 / 2) - 1, 37, 3, 1, "#ffffff").set(bx2 + Math.round(bw2 / 2), 38, "#ffffff");
     B.text(bx2 + 3, 29, s.bubble, i === 1 ? "#1d7a4a" : "#1c2747");
   });
@@ -206,7 +206,7 @@ const GAME_ICON = {
 };
 /** A wall-mounted high-score screen (the minigames of the 3D island: results only) and a jukebox (the track of the day). */
 export function recroom(d) {
-  const W = 256, H = 100, BAR = 90, FLOOR = 78, p = PAL.night;
+  const W = 256, H = 102, BAR = 90, FLOOR = 78, p = PAL.night;
   const bg = new Layer(W, H), fg = new Layer(W, H), ui = new Layer(W, H), neon = [new Layer(W, H), new Layer(W, H), new Layer(W, H)];
   // wall planks and a tatami floor
   for (let x = 0; x < W; x += 8) bg.rect(x, 0, 8, FLOOR, (x / 8) % 2 ? "#3a2921" : "#33241d").vline(x, 0, FLOOR, "#271a15");
@@ -261,7 +261,7 @@ const LANG = { Rust: "#dea584", TypeScript: "#3178c6", JavaScript: "#e0c52a", Py
 
 /** A "restore a saved game" dialog in the style of old adventure games: the repositories worth opening are the save slots. */
 export function saves(d) {
-  const W = 256, H = 100, BAR = 90, p = PAL.night;
+  const W = 256, H = 102, BAR = 90, p = PAL.night;
   const bg = new Layer(W, H), fg = new Layer(W, H), ui = new Layer(W, H), sel = new Layer(W, H);
   for (let y = 0; y < BAR; y++) bg.hline(0, y, W, y % 2 ? "#0e1538" : "#111a42");
   const r = rng(9); for (let k = 0; k < 50; k++) bg.set(Math.floor(r() * W), Math.floor(r() * BAR), "#26306a");
@@ -298,7 +298,7 @@ export function saves(d) {
 // ---------- Genesis: find the differences ----------
 /** Two runs of one seed, side by side: the same person eats the same berry at the same moment. There is nothing to find. */
 export function twins(d) {
-  const W = 256, H = 104, BAR = 94, PW = 121, PH = 76, HZ = 36, r = rng(Number(d.seed) || 1);
+  const W = 256, H = 106, BAR = 94, PW = 121, PH = 76, HZ = 36, r = rng(Number(d.seed) || 1);
   const v = new Layer(PW, PH), fire = [new Layer(PW, PH), new Layer(PW, PH)], glint = new Layer(PW, PH), ui = new Layer(W, H);
   const skyC = ["#5fa8dc", "#7dbce6", "#9fd0ee", "#c7e3ef", "#f3e3bd", "#f9cf96"];
   for (let y = 0; y < HZ; y++) for (let x = 0; x < PW; x++) { const f = (y / HZ) * 6, i = Math.floor(f); v.set(x, y, skyC[i > 0 && f - i < 0.3 && (x + y) % 2 ? i - 1 : i]); }
@@ -326,7 +326,7 @@ export function twins(d) {
     `<g class="why">${L((l) => bubble(l, 34, 44, "WHY?", "#c8392e"))}</g><g class="oh">${L((l) => bubble(l, 47, 46, "!"))}</g>`;
   // the page around the two panels: newspaper puzzle
   ui.rect(0, 0, W, H, "#f3ead2").rect(4, 14, PW + 2, PH + 2, "#2a2620").rect(129, 14, PW + 2, PH + 2, "#2a2620");
-  [[5, "RUN 1"], [130, "RUN 2"]].forEach(([x, t]) => { const id = `seed ${d.seed}`; ui.text(x, 4, t, "#2a2620"); ui.text(x + PW - textWidth(id), 4, id, "#97896a"); });
+  [[5, "RUN 1"], [130, "RUN 2"]].forEach(([x, t]) => { const id = `seed ${d.seed}`; ui.text(x, 4, t, "#2a2620"); ui.text(x + 36, 4, id, "#97896a"); });
   statusBar(ui, W, BAR, "Find the differences", "0 found", { bar: "#1c2747", barText: "#f3eedd" });
   const css = `.t1,.t2{animation:t1 .4s steps(1) infinite}.t2{animation-name:t2}@keyframes t1{50%{opacity:0}}@keyframes t2{0%,100%{opacity:0}50%{opacity:1}}
 .gl2{animation:g2 2s steps(4) infinite}@keyframes g2{from{transform:translate(-1px,-1px)}to{transform:translate(2px,2px)}}
@@ -356,10 +356,10 @@ export const STACK = [
 ];
 /** The drill core: what the island stands on, from the surface down to bedrock. */
 export function core() {
-  const W = 268, RH = 13, H = STACK.length * RH + 12, L = new Layer(W, H), r = rng(88), X0 = 3, X1 = 265, DEEP = 57;
+  const W = 268, RH = 13, H = STACK.length * RH + 14, L = new Layer(W, H), r = rng(88), X0 = 3, X1 = 265, DEEP = 57;
   STACK.forEach(([label, text, a, b, ink], i) => {
     const y0 = 6 + i * RH;
-    for (let y = y0; y < y0 + RH; y++) for (let x = X0; x < X1; x++) { const edge = Math.round(1.4 * Math.sin(x * 0.11 + i * 2) + 0.8 * Math.sin(x * 0.31 + i)); const k = y - y0 < 2 + edge && i > 0 ? i - 1 : i; L.set(x, y, STACK[k][2]); }
+    for (let y = y0; y < (i === STACK.length - 1 ? H - 6 : y0 + RH); y++) for (let x = X0; x < X1; x++) { const edge = Math.round(1.4 * Math.sin(x * 0.11 + i * 2) + 0.8 * Math.sin(x * 0.31 + i)); const k = y - y0 < 2 + edge && i > 0 ? i - 1 : i; L.set(x, y, STACK[k][2]); }
     for (let k = 0; k < 46; k++) { const x = X0 + Math.floor(r() * (X1 - X0 - 6)), y = y0 + 3 + Math.floor(r() * (RH - 3)); if (i % 3 === 0) L.hline(x, y, 3 + Math.floor(r() * 5), b); else if (i % 3 === 1) L.rect(x, y, 2, 1, b).set(x + 1, y + 1, b); else L.set(x, y, b).set(x + 1, y - 1, b).set(x + 2, y, b); }
   });
   // a core is round: light along the top edge, shade along both sides
