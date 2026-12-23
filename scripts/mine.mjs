@@ -57,10 +57,11 @@ export function mine({ calendar, total }, layout = "wide") {
     else if (v.h && !v.up && !v.down && w % 4 === 1) { cave.vline(x + B / 2, y + 4, 3, C.woodL).set(x + B / 2, y + 3, "#ffe27a"); torches += `<circle cx="${x + B / 2 + 0.5}" cy="${y + 3.5}" r="${B}" fill="url(#torch)"/>`; }
   }
   // the words: the total on top, the price of the ore below, and the whole year on a sheet of paper
-  if (wide) L.text(gx, 6, `${total} contributions in a year`, "#ffffff").text(gx, 17, "One block is one day.", "#aeb6dc"); else L.text(gx, 6, `${total} contributions`, "#ffffff").text(gx, 16, "in a year.", "#ffffff").text(gx, 26, "One block is one day.", "#aeb6dc");
+  const m = 2, mw = (lastWeek + 1) * m + 8, mh = 7 * m + 6, mx = wide ? gx + weeks * B - mw : gx, long = `${total} contributions in a year`, title = gx + textWidth(long) + 3 > mx ? `${total} contribs in a year` : long; // the sheet hangs next to it
+  if (wide) L.text(gx, 6, title, "#ffffff").text(gx, 17, "One block is one day.", "#aeb6dc"); else L.text(gx, 6, `${total} contributions`, "#ffffff").text(gx, 16, "in a year.", "#ffffff").text(gx, 26, "One block is one day.", "#aeb6dc");
   const ly = gy + 7 * B + 6; let lx = gx; TIERS.forEach((q, i) => { const s = i === 3 ? "10+" : TIERS[i + 1][0] - q[0] > 1 ? `${q[0]}-${TIERS[i + 1][0] - 1}` : String(q[0]); L.sprite(lx, ly, ["..#..", ".###.", "#####", "#####", ".###.", "..#.."], { "#": q[1] }).set(lx + 1, ly + 1, "#ffffff").set(lx + 3, ly + 4, q[2]).set(lx + 2, ly + 5, q[2]); L.text(lx + 8, ly - 0, s, "#d5dbf5"); lx += textWidth(s) + (wide ? 16 : 17); });
   if (wide) { const s = "dug in the order I worked"; L.text(gx + weeks * B - textWidth(s), ly, s, "#8a93bd"); }
-  const m = 2, mw = (lastWeek + 1) * m + 8, mh = 7 * m + 6, mx = wide ? gx + weeks * B - mw : gx, my = wide ? 5 : ly + 13;
+  const my = wide ? 5 : ly + 13;
   L.rect(mx, my, mw, mh, "#8a6a3c").rect(mx + 1, my + 1, mw - 2, mh - 2, "#efe2bd"); all.forEach((n, i) => { const [w, d] = at(i); if (n) L.rect(mx + 4 + w * m, my + 3 + d * m, m, m, mix(tier(n)[2], "#2a1a10", 0.15)); else if (d === 3 && w % 2) L.set(mx + 4 + w * m, my + 3 + d * m, "#d9c795"); });
   const fx = mx + 3 + first * m, fw = weeks * m + 2; L.hline(fx, my + 1, fw, "#c8392e").hline(fx, my + mh - 2, fw, "#c8392e").vline(fx, my + 1, mh - 2, "#c8392e").vline(fx + fw - 1, my + 1, mh - 2, "#c8392e");
   if (!wide) L.text(mx + mw + 6, my + 6, "the year", "#aeb6dc");

@@ -47,6 +47,8 @@ export function island(d, theme) {
   const name = "ABDURAKHMAN KASYMOV", nx = Math.round((W - textWidth(name, 3)) / 2);
   S.text(nx + 1, 4, name, p.shade, 3); S.text(nx, 3, name, p.title, 3);
   const sub = "FULL-STACK ENGINEER, TASHKENT"; S.text(Math.round((W - textWidth(sub, 2)) / 2), 31, sub, p.sub, 2);
+  // a dark GitHub on a light computer with less motion gets the day tiles (see picture() in live-text.mjs): dark blue letters on black. The night ones light up over them
+  if (!night) move("dk", [nx, 3, W - nx, 45], (L) => L.text(nx + 1, 4, name, PAGE.night.shade, 3).text(nx, 3, name, PAGE.night.title, 3).text(Math.round((W - textWidth(sub, 2)) / 2), 31, sub, PAGE.night.sub, 2));
 
   // ===== the rock =====
   const wob = (a, seed) => { const n = rng(seed), v = Array.from({ length: 60 }, () => n() * 2 - 1); return (y) => { const i = Math.floor(y / 9), t = (y % 9) / 9; return a * (v[i % 60] * (1 - t) + v[(i + 1) % 60] * t); }; };
@@ -296,6 +298,7 @@ export function island(d, theme) {
 const CSS = `.f1,.f2{animation:f1 1.2s steps(1) infinite}.f2{animation-name:f2}@keyframes f1{50%{opacity:0}}@keyframes f2{0%,100%{opacity:0}50%{opacity:1}}
 .tw{animation:tw 3.6s steps(3) infinite}@keyframes tw{0%,100%{opacity:0}50%{opacity:1}}
 .bl{animation:f1 1.2s steps(1) infinite}
+.dk{opacity:0}@media(prefers-color-scheme:dark){.dk{opacity:1}}
 .fl{animation:fl 3s steps(1) infinite}@keyframes fl{0%,100%{opacity:.8}20%{opacity:1}40%{opacity:.68}73.3333%{opacity:.94}}
 .drift{animation:drift 24s steps(24) infinite alternate}@keyframes drift{from{transform:translateX(-10px)}to{transform:translateX(14px)}}
 .petal{animation:petal 9.6s steps(8) infinite}@keyframes petal{0%{transform:translate(0,0);opacity:0}16.6667%{opacity:1}50%{transform:translate(9px,18px)}83.3333%{opacity:1}100%{transform:translate(2px,38px);opacity:0}}

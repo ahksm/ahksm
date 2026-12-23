@@ -13,11 +13,13 @@ const block = (text) => `\n\n${text}\n\n`;
 /**
  * A picture for every visitor: the dark theme, a phone, less motion (the same file with #still, see pixel.mjs).
  * The first source that matches wins, so the narrowest conditions come first.
+ * "(prefers-color-scheme:dark)" next to another condition has no space on purpose. For people with a fixed theme GitHub's script
+ * makes every source with "prefers-color-scheme: dark" match always or never, and the other half of the condition is lost.
  */
 export function picture(name, { dir = "cards", themed = false, phone = false, still = true, width = "100%", alt = "", align = "" }) {
   const file = (small, theme) => `./${dir}/${name}${small ? "-phone" : ""}${themed ? `-${theme}` : ""}.svg`, sources = [];
   for (const calm of still ? [true, false] : [false]) for (const small of phone ? [true, false] : [false]) for (const theme of themed ? ["night", "day"] : [""]) {
-    const media = [calm && "(prefers-reduced-motion: reduce)", small && "(max-width: 600px)", theme === "night" && "(prefers-color-scheme: dark)"].filter(Boolean).join(" and ");
+    const media = [calm && "(prefers-reduced-motion: reduce)", small && "(max-width: 600px)", theme === "night" && (calm || small ? "(prefers-color-scheme:dark)" : "(prefers-color-scheme: dark)")].filter(Boolean).join(" and ");
     if (media) sources.push(`<source media="${media}" srcset="${file(small, theme)}${calm ? "#still" : ""}">`);
   }
   const img = `<img src="${file(false, "day")}" width="${width}"${align ? ` align="${align}"` : ""} alt="${attr(alt)}">`;
