@@ -108,11 +108,16 @@ export function island(d, theme) {
     if (d.season?.newYear) { S.sprite(x - 3, b - 49, ["...#...", "..###..", "#######", ".#####.", ".##.##."], { "#": "#ffd451" }); const at = [[-2, 34], [3, 30], [-5, 25], [1, 23], [5, 19], [-7, 16], [-1, 14], [7, 11], [-9, 8], [3, 7], [9, 5]], col = ["#ff5a4c", "#ffd451", "#5fd3ff", "#ff8ad0"];
       two([x - 12, b - 46, x + 12, b], (L) => at.forEach(([i, j], k) => k % 2 && L.rect(x + i, b - j, 2, 2, col[k % 4])), (L) => at.forEach(([i, j], k) => k % 2 || L.rect(x + i, b - j, 2, 2, col[k % 4])), 1.6);
       S.rect(x - 11, b - 5, 6, 5, "#c8392e").vline(x - 8, b - 5, 5, "#ffd451").rect(x + 6, b - 4, 5, 4, "#2f8a6a").vline(x + 8, b - 4, 4, "#f8f6ee"); if (night) glow("tg", x, b - 20, 24, "#ffd9a0", 0.35, "fl"); }
-    if (d.season?.navruz) { const y = G(214), P = (L, q) => { person(L, 217, y - 16, { top: "#3f8a5a", hair: "#2a211f", arms: "front", flip: true }); L.line(216 + q, y - 6, 209 + q, y - 16, C.woodL).rect(207 + q, y - 17, 3, 2, C.woodL); };
-      S.rect(199, y - 3, 3, 3, "#4a4f60").rect(212, y - 3, 3, 3, "#4a4f60").rect(197, y - 13, 20, 2, "#6b7186").rect(198, y - 11, 18, 5, "#2b2f3d").rect(200, y - 6, 14, 2, "#2b2f3d").rect(199, y - 13, 16, 1, "#b5763a");
-      two([199, y - 6, 215, y], (L) => L.sprite(203, y - 4, ["..#..#.", ".#Y##Y#", "#YYYYY#"], { "#": "#e8562a", Y: "#ffb43a" }), (L) => L.sprite(203, y - 4, [".#..#..", "#Y##Y#.", "#YYYYY#"], { "#": "#e8562a", Y: "#ffb43a" }), 0.4);
-      move("stir", [205, y - 18, 228, y], (L) => P(L, 0)); glow("sm", 207, y - 5, 16, "#ff9a3a", 0.5, "fl"); }
-    if (d.season?.birthday) { const y = G(214); S.rect(206, y - 7, 12, 7, "#f7d6df").hline(206, y - 7, 12, "#ffffff").rect(208, y - 11, 8, 4, "#ffffff").vline(210, y - 14, 3, "#5fd3ff").vline(213, y - 14, 3, "#ff8ad0").set(210, y - 15, "#ffd451").set(213, y - 15, "#ffd451"); } }
+    // between the sakura and the lantern: a pot of sumalak for Navruz, a cake on my birthday
+    if (d.season?.navruz) { const y = G(152);
+      S.rect(140, y - 3, 3, 3, "#4a4f60").rect(153, y - 3, 3, 3, "#4a4f60").rect(138, y - 13, 20, 2, "#6b7186").rect(139, y - 11, 18, 5, "#2b2f3d").rect(141, y - 6, 14, 2, "#2b2f3d").rect(140, y - 13, 16, 1, "#b5763a");
+      two([140, y - 6, 156, y], (L) => L.sprite(144, y - 4, ["..#..#.", ".#Y##Y#", "#YYYYY#"], { "#": "#e8562a", Y: "#ffb43a" }), (L) => L.sprite(144, y - 4, [".#..#..", "#Y##Y#.", "#YYYYY#"], { "#": "#e8562a", Y: "#ffb43a" }), 0.4);
+      move("stir", [146, y - 18, 169, y], (L) => { person(L, 158, y - 16, { top: "#3f8a5a", hair: "#2a211f", arms: "front", flip: true }); L.line(157, y - 6, 150, y - 16, C.woodL).rect(148, y - 17, 3, 2, C.woodL); }); glow("sm", 148, y - 5, 16, "#ff9a3a", 0.5, "fl"); }
+    if (d.season?.birthday) { const x = 143, y = G(151), cream = "#fff6ee";
+      S.rect(x - 2, y - 5, 20, 2, C.woodL).rect(x, y - 3, 2, 3, C.wood).rect(x + 14, y - 3, 2, 3, C.wood).rect(x + 1, y - 12, 14, 7, "#e8759c").hline(x + 1, y - 12, 14, cream).hline(x + 1, y - 6, 14, "#c9557e").rect(x + 4, y - 17, 8, 5, "#8a4b32").hline(x + 4, y - 17, 8, cream);
+      for (const [i, n] of [[1, 2], [4, 1], [6, 3], [9, 1], [11, 2], [14, 3]]) S.vline(x + i, y - 11, n, cream); for (const [i, n] of [[5, 2], [8, 1], [10, 2]]) S.vline(x + i, y - 16, n, cream);
+      const candles = [[5, "#4aa8e8"], [8, "#e8a52a"], [10, "#d45aa0"]]; for (const [i, c] of candles) S.vline(x + i, y - 21, 4, c);
+      two([x + 3, y - 25, x + 13, y - 21], (L) => candles.forEach(([i]) => L.vline(x + i, y - 24, 2, "#ffb43a").set(x + i, y - 22, "#ffe08a")), (L) => candles.forEach(([i]) => L.set(x + i, y - 23, "#ff8a3a").set(x + i, y - 22, "#ffe08a")), 0.5); glow("ck", x + 8, y - 22, night ? 14 : 8, "#ffcf7a", night ? 0.7 : 0.5, "fl"); } }
   // the torii: the way into the 3D island
   { const x = 268, b = G(300);
     S.rect(x + 8, b - 44, 5, 44, C.red).rect(x + 51, b - 44, 5, 44, C.red).vline(x + 12, b - 44, 44, C.redD).vline(x + 55, b - 44, 44, C.redD).rect(x + 6, b - 3, 9, 3, "#3a3f55").rect(x + 49, b - 3, 9, 3, "#3a3f55");

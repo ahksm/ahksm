@@ -11,9 +11,9 @@ const NOTES = {
   week: { label: "LAST 7 DAYS", paper: "mint", draw: (L, x, y, w, d, ink) => {
     // seven days as GitHub's own green squares, stacked: a square for every kind of day
     const max = Math.max(1, ...d.last7); d.last7.forEach((n, i) => { const h = n ? 3 + Math.round(13 * Math.sqrt(n / max)) : 2; L.rect(x + i * 9 + 1, y + 27 - h, 7, h, shade(n)).hline(x + i * 9 + 1, y + 27 - h, 7, n ? "#d8f5dc" : GREEN[0]); });
-    L.text(x, y + 30, `${d.week} contribs`, ink[2]); } },
+    const t = `${d.week} contribs`; L.text(x, y + 30, textWidth(t) > w ? `${d.week} total` : t, ink[2]); } },
   music: { label: "JUKEBOX", paper: "pink", draw: (L, x, y, w, d, ink) => { const t = d.track; if (!t) return L.text(x, y + 10, "resting", ink[2]); const lines = wrap(t.title, 15).slice(0, 2); lines.forEach((l, i) => L.text(x, y + 10 + i * 10, l, ink[2])); L.text(x, y + 10 + lines.length * 10, t.artist, "#a03c5c"); } },
-  next: { label: "NEXT", paper: "blue", draw: (L, x, y, w, d, ink) => { const n = d.next; if (n.days) L.text(x, y + 10, String(n.days), "#c2362d", 2).text(x + textWidth(String(n.days), 2) + 4, y + 17, n.days === 1 ? "day" : "days", ink[2]); else L.text(x, y + 10, "TODAY", "#c2362d"); L.text(x, y + 30, n.name, ink[2]); } }
+  next: { label: (d) => (d.next.days ? "NEXT" : "TODAY"), paper: "blue", draw: (L, x, y, w, d, ink) => { const n = d.next, far = textWidth(String(n.days), 2) + 4 + textWidth("days") > w; if (far) L.text(x, y + 10, `${n.days} days`, "#c2362d").text(x, y + 20, "to", ink[2]); else if (n.days) L.text(x, y + 10, String(n.days), "#c2362d", 2).text(x + textWidth(String(n.days), 2) + 4, y + 17, n.days === 1 ? "day" : "days", ink[2]); else L.text(x, y + 20, "Happy", "#c2362d"); L.text(x, y + 30, n.name, n.days ? ink[2] : "#c2362d"); } }
 };
 const LAYOUT = { // sheet: [note, x, y, width, how far it hangs]; the board is drawn around them
   wide: { W: 344, H: 76, scale: 3, sheets: [["push", 26, 23, 65, 0], ["week", 94, 23, 71, 1], ["music", 168, 23, 95, 0], ["next", 266, 23, 53, 1]] },
@@ -37,7 +37,7 @@ export function tonight(d, theme, layout = "wide") {
   for (const [name, x, y0, w, down] of sheets) {
     const { label, paper, draw } = NOTES[name], ink = PAPER[paper], y = y0 + down, h = 43;
     L.rect(x + 1, y + 1, w, h, "#4c2f20").rect(x, y, w, h, ink[0]).hline(x, y + h - 1, w, ink[1]).vline(x + w - 1, y, h, ink[1]).set(x + w - 1, y + h - 1, "#8a5a38").set(x + w - 2, y + h - 1, "#8a5a38").set(x + w - 1, y + h - 2, "#8a5a38");
-    L.text(x + 3, y + 3, label, ink[1] === "#d9c598" ? "#a8803c" : ink[1] === "#dba9b0" ? "#b96a7c" : ink[1] === "#9fbfd4" ? "#5f8aa8" : "#5d9a72");
+    L.text(x + 3, y + 3, typeof label === "function" ? label(d) : label, ink[1] === "#d9c598" ? "#a8803c" : ink[1] === "#dba9b0" ? "#b96a7c" : ink[1] === "#9fbfd4" ? "#5f8aa8" : "#5d9a72");
     draw(L, x + 3, y + 3, w - 6, d, ink);
     L.rect(x + w - 6, y - 1, 3, 3, "#d8402e").set(x + w - 6, y - 1, "#ff8a7a"); // a pin
   }

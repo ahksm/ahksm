@@ -53,7 +53,7 @@ export function mine({ calendar, total }, layout = "wide") {
     const [w, d] = key.split(",").map(Number), x = X(w), y = Y(d), has = (a, b) => seen.has(`${a},${b}`), o = find(w, d); if (w < 0) { cave.rect(shaft + 18, y, gx - shaft - 18, B, "#12111a").hline(shaft + 18, y + B - 1, gx - shaft - 18, "#6d4a2e"); continue; }
     cave.rect(x, y, B, B, "#12111a"); if ((w * 3 + d * 5) % 4 === 0) cave.rect(x + 2, y + 3, 3, 1, "#1d1b28"); if (!has(w, d + 1)) cave.hline(x, y + B - 1, B, "#6d4a2e"); if (!has(w, d - 1)) cave.hline(x, y, B, "#08080d");
     if (v.down || v.up) for (let j = 0; j < B; j++) { cave.set(x + 1, y + j, C.wood).set(x + B - 2, y + j, C.wood); if (j % 3 === 1) cave.hline(x + 2, y + j, B - 4, "#8f5c36"); }
-    if (o?.n) { const q = tier(o.n), s = String(o.n), tw = wide ? s.length * 4 - 1 : textWidth(s), nx = x + Math.ceil((B - tw) / 2); cave.rect(x + 1, y + 1, B - 2, B - 2, mix(q[2], "#12111a", 0.45)); if (wide) tiny(cave, nx, y + 3, o.n, q[3]); else cave.text(nx, y + 4, s, q[3]); }
+    if (o?.n) { const q = tier(o.n), s = String(o.n), tw = wide ? s.length * 4 - 1 : textWidth(s), nx = x + Math.ceil((B - tw) / 2); cave.rect(x + 1, y + 1, B - 2, B - 2, mix(q[2], "#12111a", 0.45)); if (wide && o.n > 99) cave.sprite(x + 2, y + 2, ["..#..", ".###.", "#####", ".###.", "..#.."], { "#": q[3] }); /* three digits do not fit: a gem */ else if (wide) tiny(cave, nx, y + 3, o.n, q[3]); else cave.text(nx, y + 4, s, q[3]); }
     else if (v.h && !v.up && !v.down && w % 4 === 1) { cave.vline(x + B / 2, y + 4, 3, C.woodL).set(x + B / 2, y + 3, "#ffe27a"); torches += `<circle cx="${x + B / 2 + 0.5}" cy="${y + 3.5}" r="${B}" fill="url(#torch)"/>`; }
   }
   // the words: the total on top, the price of the ore below, and the whole year on a sheet of paper
