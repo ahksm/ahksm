@@ -14,7 +14,7 @@ export const REPOS = {
   "Grinch-Bot": "a quest for one Secret Santa present. You prove every task with a photo or a video.",
   "vue-cinema": "my first landing site, 2022. It stays."
 };
-/** A commit message about how or where things run is not printed, only its date is. */
+/** Only messages about the simulation itself are quoted; for maintenance commits the date is enough. */
 const QUIET = /\b(deploy\w*|server\w*|secrets?|tokens?|passwords?|keys?|ssh|infra\w*|env|staging|prod\w*|workflows?|\.github|ya?ml|cloudflare|worker|gpu|pc|admin\w*|hosts?|ip)\b/i;
 const GAMES = [["parkour", "PARKOUR"], ["dropper", "DROPPER"], ["tntrun", "TNT RUN"], ["range", "RANGE"]];
 

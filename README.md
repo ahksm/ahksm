@@ -308,4 +308,4 @@ In words: React, Next.js, Vue, Three.js · React Native, Expo · NestJS, Go, Nod
 
 <p align="center"><a href="#user-content-map" title="Back to the map"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/void.svg#still"><img src="./assets/void.svg" width="100%" alt="You fell out of the README. Respawn: back to the map."></picture></a></p>
 
-<sub>The icicles under the island are my last 52 weeks: the longer, the more commits. The moon is tonight's moon. A GitHub Action redraws the page a few times a day from public data, and every picture is <a href="./scripts">drawn by code</a>. Not an official Minecraft product.</sub>
+<sub>The icicles under the island are my last 52 weeks: the longer, the more contributions. The moon is tonight's moon. A GitHub Action redraws the page a few times a day from public data, and every picture is <a href="./scripts">drawn by code</a>. Not an official Minecraft product.</sub>
