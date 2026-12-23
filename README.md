@@ -2,7 +2,7 @@
 
 <p align="center"><a href="#user-content-me" title="Me"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./cards/map-me-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/map-me-day.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./cards/map-me-night.svg"><img src="./cards/map-me-day.svg" width="50%" align="top" alt="Abdurakhman Kasymov, full-stack engineer, Tashkent. A floating island sawn in half, seen from the side. On top: a pagoda gate, a snowy sakura, a stone lantern, me on a crate with a laptop, a cat. Click: about me."></picture></a><a href="#user-content-world" title="The same island in 3D"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./cards/map-world-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/map-world-day.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./cards/map-world-night.svg"><img src="./cards/map-world-day.svg" width="25%" align="top" alt="A torii gate with a portal and a sign that says 3D. Click: the 3D island."></picture></a><a href="#user-content-mail" title="Contacts"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./cards/map-mail-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/map-mail-day.svg#still"><source media="(prefers-color-scheme: dark)" srcset="./cards/map-mail-night.svg"><img src="./cards/map-mail-day.svg" width="25%" align="top" alt="A mailbox with paper planes flying out of it, and a glass dome. Click: contacts."></picture></a><a href="#user-content-sorevis" title="Sorevis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./cards/map-sorevis.svg#still"><img src="./cards/map-sorevis.svg" width="50%" align="top" alt="Under the snow, a green room called Sorevis: a plumber at a sink, a tutor on a video call, a group class, a cake made to order. Click: Sorevis."></picture></a><a href="#user-content-workshop" title="Workshop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./cards/map-workshop.svg#still"><img src="./cards/map-workshop.svg" width="50%" align="top" alt="Workshop: a coffee machine, an invitation, a black-and-gold frame, a phone, a switchboard, a headset. Click: six more products."></picture></a><a href="#user-content-rec" title="Rec room"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./cards/map-rec.svg#still"><img src="./cards/map-rec.svg" width="50%" align="top" alt="Rec room: a screen with the high scores of the 3D island, two arcade cabinets, a jukebox. Click: records and music."></picture></a><a href="#user-content-archive" title="Archive"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./cards/map-archive.svg#still"><img src="./cards/map-archive.svg" width="50%" align="top" alt="Archive: a cabinet of drawers, an old computer, a cat. Click: repositories."></picture></a><a href="#user-content-genesis" title="Genesis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./cards/map-genesis.svg#still"><img src="./cards/map-genesis.svg" width="100%" align="top" alt="Genesis: a cave with a whole valley in it, a river, acacias, people around a fire. Icicles hang under the island, one for each of the last 52 weeks. Click: Genesis."></picture></a></p>
 
-<p align="center">This is my GitHub, sawn in half. It's also a map: <b>click a room and it opens below.</b><br><sub>Nothing opened? The rooms are the list under this.</sub></p>
+<p align="center">This is my GitHub, sawn in half. It's also a map: <b>click a room and it opens below.</b><br><sub>Nothing opened? The same rooms are in the list below.</sub></p>
 
 <p align="center"><a href="https://sorevis.com">Sorevis</a> · <a href="https://akasymov.com">The island in 3D</a> · <a href="https://akasymov.com/en/simple/">Plain version</a> · <a href="https://t.me/itskasy">Telegram</a> · <a href="mailto:abdurahmankasymov0501@gmail.com">Email</a> · <a href="https://akasymov.com/resume.pdf">Résumé</a></p>
 
@@ -64,7 +64,7 @@ Last commit, 16 Dec: [Animals step 2: seasonal populations in the lab](https://g
 #### One day of it, right here
 
 <!-- live:game -->
-**You're hungry, and there are three bushes.** <sub>Seed 20261223. The berries change every night, and everybody gets the same ones.</sub>
+**You're hungry, and there are three bushes.**<br><sub>Seed 20261223. The berries change every night, and everybody gets the same ones.</sub>
 
 <details name="berries"><summary>Eat the red berries</summary><blockquote>
 
@@ -242,14 +242,16 @@ Beat a record at [akasymov.com](https://akasymov.com), and tomorrow your result 
 
 <a href="https://github.com/ahksm?tab=repositories"><img src="./cards/archive.svg" width="100%" alt="An old restore-a-saved-game dialog. The save slots are my public repositories."></a>
 
-**Last pushed:** <!-- live:saves -->[`portfolio`](https://github.com/ahksm/portfolio) JavaScript, 23 Dec · [`genesis`](https://github.com/ahksm/genesis) Rust, 16 Dec · [`invitation`](https://github.com/ahksm/invitation) TypeScript, 22 Oct · [`Renamer`](https://github.com/ahksm/Renamer) Python, 15 Apr · [`Grinch-Bot`](https://github.com/ahksm/Grinch-Bot) JavaScript, 21 Dec 2025 · [`vue-cinema`](https://github.com/ahksm/vue-cinema) CSS, 8 Jul 2022<!-- /live:saves -->
+<!-- live:saves -->
 
-- [genesis](https://github.com/ahksm/genesis): the simulation in the cave.
-- [portfolio](https://github.com/ahksm/portfolio): the code of the 3D island.
-- [invitation](https://github.com/ahksm/invitation): InviteBloom, the whole platform.
-- [Renamer](https://github.com/ahksm/Renamer): a Telegram bot that renames files and really converts them.
-- [Grinch-Bot](https://github.com/ahksm/Grinch-Bot): a quest for one Secret Santa present. You prove every task with a photo or a video.
-- [vue-cinema](https://github.com/ahksm/vue-cinema): my first landing site, 2022. It stays.
+- [portfolio](https://github.com/ahksm/portfolio): the code of the 3D island. JavaScript, 23 Dec.
+- [genesis](https://github.com/ahksm/genesis): the simulation in the cave. Rust, 16 Dec.
+- [invitation](https://github.com/ahksm/invitation): InviteBloom, the whole platform. TypeScript, 22 Oct.
+- [Renamer](https://github.com/ahksm/Renamer): a Telegram bot that renames files and really converts them. Python, 15 Apr.
+- [Grinch-Bot](https://github.com/ahksm/Grinch-Bot): a quest for one Secret Santa present. You prove every task with a photo or a video. JavaScript, 21 Dec 2025.
+- [vue-cinema](https://github.com/ahksm/vue-cinema): my first landing site, 2022. It stays. CSS, 8 Jul 2022.
+
+<!-- /live:saves -->
 
 <sub><a href="#user-content-map">↑ map</a></sub>
 

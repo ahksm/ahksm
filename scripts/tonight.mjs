@@ -45,7 +45,7 @@ export function tonight(d, theme, layout = "wide") {
   // a paper lantern at each end; the right one has a bad contact
   const [, mx, my, mw] = sheets.find(([n]) => n === "music"), eq = d.track ? Array.from({ length: 8 }, (_, k) => `<rect class="eq" x="${mx + mw - 38 + k * 4}" y="${my + 3}" width="3" height="7" fill="#c9607e" style="animation-duration:${[1, 0.5, 1.5][k % 3]}s;animation-delay:-${((k * 7) % 5) / 10}s"/>`).join("") : "";
   const lamp = (x) => { const T = new Pen(W, H); T.vline(x, 12, 5, C.ink).rect(x - 4, 18, 9, 11, "#e8512f").rect(x - 3, 17, 7, 13, "#e8512f").hline(x - 4, 21, 9, "#b23a20").hline(x - 4, 25, 9, "#b23a20").rect(x - 1, 18, 3, 11, "#ffb95c").hline(x - 2, 30, 5, C.ink).vline(x, 31, 3, "#d9a93a"); return T.paths(); };
-  const light = (x, cls) => `<circle${cls} cx="${x + 0.5}" cy="23.5" r="${night ? 19 : 10}" fill="url(#gl)"/>`, a = 10, b = W - 11;
+  const light = (x, cls) => `<ellipse${cls} cx="${x + 0.5}" cy="23.5" rx="10.5" ry="${night ? 17 : 11}" fill="url(#gl)"/>`, a = 10, b = W - 11;
   const body = L.image() + `<radialGradient id="gl"><stop offset="0" stop-color="#ff9a5a" stop-opacity="${night ? 0.75 : 0.45}"/><stop offset=".5" stop-color="#ff9a5a" stop-opacity="${night ? 0.25 : 0.14}"/><stop offset="1" stop-color="#ff9a5a" stop-opacity="0"/></radialGradient>` + eq + lamp(a) + lamp(b) + light(a, "") + light(b, ` class="bk"`);
   const css = `.bk{animation:bk 6s steps(1) infinite}@keyframes bk{0%,65%,100%{opacity:1}60%,70%{opacity:.15}75%{opacity:1}80%{opacity:.4}85%{opacity:1}}.eq{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1s steps(5) infinite alternate}@keyframes eq{from{transform:scaleY(.14)}to{transform:scaleY(1)}}`;
   const push = d.repos[0];

@@ -1,5 +1,6 @@
 // The live texts of README.md: what stands between the <!-- live:name --> marks.
 // Phones shrink the pictures and screen readers skip them, so every live number is also here as real text.
+import { REPOS } from "./data.mjs";
 
 /** Escapes text from outside (commit messages, track titles) so it cannot become markdown, HTML or a mention. */
 const md = (s) => String(s).replace(/[\\`*_{}[\]()<>#+!|~&]/g, (c) => `\\${c}`).replace(/@/g, "@\u200b").replace(/\s+/g, " ").trim();
@@ -33,7 +34,7 @@ function game({ seed, berry }) {
     fold(`water-${k}`, "Drink from the puddle, it's right here", "In two days you have a fever, in four you're dead.\n\n**Why?** Dirty water ← thirst ← the river looked too far.") + "\n" +
     fold(`water-${k}`, "Walk to the river", `It's far, but you drink as much as you want.\n\n${night(k)}`);
   const end = { poison: (c) => `You died on day one.\n\n**Why?** The ${c} berries ← hunger ← nobody had told you.\n\nThe others saw it. They won't touch the ${c} ones.`, sour: (c) => `Bitter, and your stomach hurts till evening. You're alive, and you'll remember this bush.\n\n${evening(c)}`, good: (c) => `Sweet. You'll remember this bush.\n\n${evening(c)}` };
-  return `\n**You're hungry, and there are three bushes.** <sub>Seed ${seed}. The berries change every night, and everybody gets the same ones.</sub>\n\n` +
+  return `\n**You're hungry, and there are three bushes.**<br><sub>Seed ${seed}. The berries change every night, and everybody gets the same ones.</sub>\n\n` +
     ["red", "blue", "white"].map((c) => fold("berries", `Eat the ${c} berries`, end[berry[c]](c))).join("\n") + "\n" +
     fold("berries", "Don't eat, watch the others first", `Look at the picture above: somebody ate the ${berry.poison} ones. Now you know, and it cost you nothing.\n\n${evening("watch")}`) + "\n";
 }
@@ -50,7 +51,7 @@ export function liveBlocks(d) {
     records: block(`**Records:** ${records.map((g) => `${label[g.key]} ${g.result}`).join(" · ") || "none yet"}.${free.length && records.length ? ` Nobody has a record in ${free.join(" and ")} yet.` : ""}`),
     music: block(`**Jukebox today:** ${d.track ? `${md(d.track.title)}, ${md(d.track.artist)}. ` : ""}${d.trackCount} tracks in the playlist, ${d.playTime}.`),
     builds: block(d.builds === "0" ? "The gallery of the AI builder is empty right now, so the first build in it could be yours." : `The AI builder's gallery: ${d.builds === "1" ? "1 build" : `${d.builds} builds`} so far.`),
-    saves: d.repos.map((r) => `[\`${r.name}\`](${r.url}) ${r.language || "text"}, ${r.date}`).join(" · ")
+    saves: block(d.repos.map((r) => `- [${r.name}](${r.url}): ${REPOS[r.name]} ${r.language || "Text"}, ${r.date.replace(/ /g, "\u00a0")}.`).join("\n"))
   };
   if (!d.calendar) delete out.mine; if (!d.repos.length) delete out.saves; if (!d.track) { delete out.music; delete out.records; } // nothing to say: what is written stays
   return out;
