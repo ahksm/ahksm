@@ -10,7 +10,7 @@ I'm **Abdurakhman Kasymov**, a full-stack engineer from Tashkent, over four year
 
 Right now it's two of them: **Sorevis**, my own platform for any kind of service, and the ERP for a network of coffee machines at **Ayalito**. A lot of the work is AI: in Sorevis it understands voice messages and answers clients, on my island it builds what you describe. Open to offers.
 
-<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push portfolio, 23 Dec; 55 contributions in the last 7 days; on the jukebox 2003, Liaze; 8 days to New Year."></picture><!-- /live:tonight --></a></p>
+<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push portfolio, 23 Dec; 55 contributions in the last 7 days; on the jukebox My Nocturnal Serenade, YOHIO; 7 days to New Year."></picture><!-- /live:tonight --></a></p>
 
 <details name="rooms" open>
 <summary><b>Sorevis</b> · a platform for any kind of service</summary>
@@ -64,11 +64,11 @@ Last commit, 16 Dec: [Animals step 2: seasonal populations in the lab](https://g
 #### One day of it, right here
 
 <!-- live:game -->
-**You're hungry, and there are three bushes.**<br><sub>Seed 20261224. The berries change every night, and everybody gets the same ones.</sub>
+**You're hungry, and there are three bushes.**<br><sub>Seed 20261225. The berries change every night, and everybody gets the same ones.</sub>
 
 <details name="berries"><summary>Eat the red berries</summary><blockquote>
 
-Bitter, and your stomach hurts till evening. You're alive, and you'll remember this bush.
+Sweet. You'll remember this bush.
 
 **Evening. You're thirsty.**
 
@@ -87,7 +87,7 @@ It's far, but you drink as much as you want.
 
 <details name="night-red"><summary>Sit down with them</summary><blockquote>
 
-They move over. In the morning a child follows you to the blue bush and picks the same berries as you.
+They move over. In the morning a child follows you to the red bush and picks the same berries as you.
 
 You lived a day and somebody learned from it. The real one goes on from here: [ahksm/genesis](https://github.com/ahksm/genesis).
 
@@ -103,7 +103,7 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 </blockquote></details>
 <details name="berries"><summary>Eat the blue berries</summary><blockquote>
 
-Sweet. You'll remember this bush.
+Bitter, and your stomach hurts till evening. You're alive, and you'll remember this bush.
 
 **Evening. You're thirsty.**
 
@@ -122,7 +122,7 @@ It's far, but you drink as much as you want.
 
 <details name="night-blue"><summary>Sit down with them</summary><blockquote>
 
-They move over. In the morning a child follows you to the blue bush and picks the same berries as you.
+They move over. In the morning a child follows you to the red bush and picks the same berries as you.
 
 You lived a day and somebody learned from it. The real one goes on from here: [ahksm/genesis](https://github.com/ahksm/genesis).
 
@@ -166,7 +166,7 @@ It's far, but you drink as much as you want.
 
 <details name="night-watch"><summary>Sit down with them</summary><blockquote>
 
-They move over. In the morning a child follows you to the blue bush and picks the same berries as you.
+They move over. In the morning a child follows you to the red bush and picks the same berries as you.
 
 You lived a day and somebody learned from it. The real one goes on from here: [ahksm/genesis](https://github.com/ahksm/genesis).
 
@@ -219,7 +219,7 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 
 <!-- live:music -->
 
-**Jukebox today:** 2003, Liaze. 122 tracks in the playlist, 6 h 50 min.
+**Jukebox today:** My Nocturnal Serenade, YOHIO. 122 tracks in the playlist, 6 h 50 min.
 
 <!-- /live:music -->
 
