@@ -10,7 +10,7 @@ I'm **Abdurakhman Kasymov**, a full-stack engineer from Tashkent, over four year
 
 Right now it's two of them: **Sorevis**, my own platform for any kind of service, and the ERP for a network of coffee machines at **Ayalito**. A lot of the work is AI: in Sorevis it understands voice messages and answers clients, on my island it builds what you describe. Open to offers.
 
-<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push portfolio, 23 Dec; 53 contributions in the last 7 days; on the jukebox My Nocturnal Serenade, YOHIO; 7 days to New Year."></picture><!-- /live:tonight --></a></p>
+<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push portfolio, 23 Dec; 53 contributions in the last 7 days; on the jukebox Bamboleo, Gipsy Kings; 6 days to New Year."></picture><!-- /live:tonight --></a></p>
 
 <details name="rooms" open>
 <summary><b>Sorevis</b> · a platform for any kind of service</summary>
@@ -64,7 +64,7 @@ Last commit, 16 Dec: [Animals step 2: seasonal populations in the lab](https://g
 #### One day of it, right here
 
 <!-- live:game -->
-**You're hungry, and there are three bushes.**<br><sub>Seed 20261225. The berries change every night, and everybody gets the same ones.</sub>
+**You're hungry, and there are three bushes.**<br><sub>Seed 20261226. The berries change every night, and everybody gets the same ones.</sub>
 
 <details name="berries"><summary>Eat the red berries</summary><blockquote>
 
@@ -103,31 +103,40 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 </blockquote></details>
 <details name="berries"><summary>Eat the blue berries</summary><blockquote>
 
+You died on day one.
+
+**Why?** The blue berries ← hunger ← nobody had told you.
+
+The others saw it. They won't touch the blue ones.
+
+</blockquote></details>
+<details name="berries"><summary>Eat the white berries</summary><blockquote>
+
 Bitter, and your stomach hurts till evening. You're alive, and you'll remember this bush.
 
 **Evening. You're thirsty.**
 
-<details name="water-blue"><summary>Drink from the puddle, it's right here</summary><blockquote>
+<details name="water-white"><summary>Drink from the puddle, it's right here</summary><blockquote>
 
 In two days you have a fever, in four you're dead.
 
 **Why?** Dirty water ← thirst ← the river looked too far.
 
 </blockquote></details>
-<details name="water-blue"><summary>Walk to the river</summary><blockquote>
+<details name="water-white"><summary>Walk to the river</summary><blockquote>
 
 It's far, but you drink as much as you want.
 
 **Night. There's a fire on the bank, and people around it.**
 
-<details name="night-blue"><summary>Sit down with them</summary><blockquote>
+<details name="night-white"><summary>Sit down with them</summary><blockquote>
 
 They move over. In the morning a child follows you to the red bush and picks the same berries as you.
 
 You lived a day and somebody learned from it. The real one goes on from here: [ahksm/genesis](https://github.com/ahksm/genesis).
 
 </blockquote></details>
-<details name="night-blue"><summary>Sleep on your own</summary><blockquote>
+<details name="night-white"><summary>Sleep on your own</summary><blockquote>
 
 It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody else knows it.
 
@@ -136,18 +145,9 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 </blockquote></details>
 
 </blockquote></details>
-<details name="berries"><summary>Eat the white berries</summary><blockquote>
-
-You died on day one.
-
-**Why?** The white berries ← hunger ← nobody had told you.
-
-The others saw it. They won't touch the white ones.
-
-</blockquote></details>
 <details name="berries"><summary>Don't eat, watch the others first</summary><blockquote>
 
-Look at the picture above: somebody ate the white ones. Now you know, and it cost you nothing.
+Look at the picture above: somebody ate the blue ones. Now you know, and it cost you nothing.
 
 **Evening. You're thirsty.**
 
@@ -219,7 +219,7 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 
 <!-- live:music -->
 
-**Jukebox today:** My Nocturnal Serenade, YOHIO. 122 tracks in the playlist, 6 h 50 min.
+**Jukebox today:** Bamboleo, Gipsy Kings. 122 tracks in the playlist, 6 h 50 min.
 
 <!-- /live:music -->
 
