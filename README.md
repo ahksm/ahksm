@@ -10,7 +10,7 @@ I'm **Abdurakhman Kasymov**, a full-stack engineer from Tashkent, over four year
 
 Right now it's two of them: **Sorevis**, my own platform for any kind of service, and the ERP for a network of coffee machines at **Ayalito**. A lot of the work is AI: in Sorevis it understands voice messages and answers clients, on my island it builds what you describe. Open to offers.
 
-<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push portfolio, 27 Dec; 67 contributions in the last 7 days; on the jukebox Your Idol, Saja Boys; 5 days to New Year."></picture><!-- /live:tonight --></a></p>
+<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push portfolio, 27 Dec; 67 contributions in the last 7 days; on the jukebox Bim Bam toi, Carla; 4 days to New Year."></picture><!-- /live:tonight --></a></p>
 
 <details name="rooms" open>
 <summary><b>Sorevis</b> · a platform for any kind of service</summary>
@@ -64,7 +64,7 @@ Last commit, 16 Dec: [Animals step 2: seasonal populations in the lab](https://g
 #### One day of it, right here
 
 <!-- live:game -->
-**You're hungry, and there are three bushes.**<br><sub>Seed 20261227. The berries change every night, and everybody gets the same ones.</sub>
+**You're hungry, and there are three bushes.**<br><sub>Seed 20261228. The berries change every night, and everybody gets the same ones.</sub>
 
 <details name="berries"><summary>Eat the red berries</summary><blockquote>
 
@@ -219,7 +219,7 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 
 <!-- live:music -->
 
-**Jukebox today:** Your Idol, Saja Boys. 122 tracks in the playlist, 6 h 50 min.
+**Jukebox today:** Bim Bam toi, Carla. 122 tracks in the playlist, 6 h 50 min.
 
 <!-- /live:music -->
 
