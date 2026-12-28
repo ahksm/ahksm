@@ -10,7 +10,7 @@ I'm **Abdurakhman Kasymov**, a full-stack engineer from Tashkent, over four year
 
 Right now it's two of them: **Sorevis**, my own platform for any kind of service, and the ERP for a network of coffee machines at **Ayalito**. A lot of the work is AI: in Sorevis it understands voice messages and answers clients, on my island it builds what you describe. Open to offers.
 
-<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push portfolio, 27 Dec; 51 contributions in the last 7 days; on the jukebox Bim Bam toi, Carla; 4 days to New Year."></picture><!-- /live:tonight --></a></p>
+<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push genesis, 16 Dec; 53 contributions in the last 7 days; on the jukebox Until I Found You, Stephen Sanchez; 3 days to New Year."></picture><!-- /live:tonight --></a></p>
 
 <details name="rooms" open>
 <summary><b>Sorevis</b> · a platform for any kind of service</summary>
@@ -64,11 +64,11 @@ Last commit, 16 Dec: [Animals step 2: seasonal populations in the lab](https://g
 #### One day of it, right here
 
 <!-- live:game -->
-**You're hungry, and there are three bushes.**<br><sub>Seed 20261228. The berries change every night, and everybody gets the same ones.</sub>
+**You're hungry, and there are three bushes.**<br><sub>Seed 20261229. The berries change every night, and everybody gets the same ones.</sub>
 
 <details name="berries"><summary>Eat the red berries</summary><blockquote>
 
-Sweet. You'll remember this bush.
+Bitter, and your stomach hurts till evening. You're alive, and you'll remember this bush.
 
 **Evening. You're thirsty.**
 
@@ -87,7 +87,7 @@ It's far, but you drink as much as you want.
 
 <details name="night-red"><summary>Sit down with them</summary><blockquote>
 
-They move over. In the morning a child follows you to the red bush and picks the same berries as you.
+They move over. In the morning a child follows you to the blue bush and picks the same berries as you.
 
 You lived a day and somebody learned from it. The real one goes on from here: [ahksm/genesis](https://github.com/ahksm/genesis).
 
@@ -103,7 +103,7 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 </blockquote></details>
 <details name="berries"><summary>Eat the blue berries</summary><blockquote>
 
-Bitter, and your stomach hurts till evening. You're alive, and you'll remember this bush.
+Sweet. You'll remember this bush.
 
 **Evening. You're thirsty.**
 
@@ -122,7 +122,7 @@ It's far, but you drink as much as you want.
 
 <details name="night-blue"><summary>Sit down with them</summary><blockquote>
 
-They move over. In the morning a child follows you to the red bush and picks the same berries as you.
+They move over. In the morning a child follows you to the blue bush and picks the same berries as you.
 
 You lived a day and somebody learned from it. The real one goes on from here: [ahksm/genesis](https://github.com/ahksm/genesis).
 
@@ -166,7 +166,7 @@ It's far, but you drink as much as you want.
 
 <details name="night-watch"><summary>Sit down with them</summary><blockquote>
 
-They move over. In the morning a child follows you to the red bush and picks the same berries as you.
+They move over. In the morning a child follows you to the blue bush and picks the same berries as you.
 
 You lived a day and somebody learned from it. The real one goes on from here: [ahksm/genesis](https://github.com/ahksm/genesis).
 
@@ -219,7 +219,7 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 
 <!-- live:music -->
 
-**Jukebox today:** Bim Bam toi, Carla. 122 tracks in the playlist, 6 h 50 min.
+**Jukebox today:** Until I Found You, Stephen Sanchez. 122 tracks in the playlist, 6 h 50 min.
 
 <!-- /live:music -->
 
@@ -244,7 +244,6 @@ Beat a record at [akasymov.com](https://akasymov.com), and tomorrow your result 
 
 <!-- live:saves -->
 
-- [portfolio](https://github.com/ahksm/portfolio): the code of the 3D island. JavaScript, 27 Dec.
 - [genesis](https://github.com/ahksm/genesis): the simulation in the cave. Rust, 16 Dec.
 - [invitation](https://github.com/ahksm/invitation): InviteBloom, the whole platform. TypeScript, 22 Oct.
 - [Renamer](https://github.com/ahksm/Renamer): a Telegram bot that renames files and really converts them. Python, 15 Apr.
@@ -298,7 +297,7 @@ If you're hiring or have a project, write. Any of the three languages will do: *
 
 <br>
 
-<p align="center"><a href="https://github.com/ahksm?tab=repositories" title="My repositories"><!-- live:mine --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/mine-phone.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/mine.svg#still"><source media="(max-width: 600px)" srcset="./cards/mine-phone.svg"><img src="./cards/mine.svg" width="100%" alt="The last months of contributions as a mine: a block is a day, ore is work. 260 contributions in a year."></picture><!-- /live:mine --></a></p>
+<p align="center"><a href="https://github.com/ahksm?tab=repositories" title="My repositories"><!-- live:mine --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/mine-phone.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/mine.svg#still"><source media="(max-width: 600px)" srcset="./cards/mine-phone.svg"><img src="./cards/mine.svg" width="100%" alt="The last months of contributions as a mine: a block is a day, ore is work. 246 contributions in a year."></picture><!-- /live:mine --></a></p>
 
 **What the island stands on**
 
