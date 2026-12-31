@@ -10,7 +10,7 @@ I'm **Abdurakhman Kasymov**, a full-stack engineer from Tashkent, over four year
 
 Right now it's two of them: **Sorevis**, my own platform for any kind of service, and the ERP for a network of coffee machines at **Ayalito**. A lot of the work is AI: in Sorevis it understands voice messages and answers clients, on my island it builds what you describe. Open to offers.
 
-<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push genesis, 16 Dec; 0 contributions in the last 7 days; on the jukebox Palladio, Escala; 1 day to New Year."></picture><!-- /live:tonight --></a></p>
+<p align="center"><a href="https://akasymov.com" title="akasymov.com"><!-- live:tonight --><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg#still"><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./cards/tonight-phone-day.svg#still"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="./cards/tonight-night.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="./cards/tonight-day.svg#still"><source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="./cards/tonight-phone-night.svg"><source media="(max-width: 600px)" srcset="./cards/tonight-phone-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./cards/tonight-night.svg"><img src="./cards/tonight-day.svg" width="100%" alt="Tonight on the island: last push genesis, 16 Dec 2026; 10 contributions in the last 7 days; on the jukebox Skyfall, Adelaide; today is New Year."></picture><!-- /live:tonight --></a></p>
 
 <details name="rooms" open>
 <summary><b>Sorevis</b> · a platform for any kind of service</summary>
@@ -57,14 +57,14 @@ There are no language models inside. The core is in Rust, and the same seed alwa
 
 <!-- live:genesis -->
 
-Last commit, 16 Dec: [Animals step 2: seasonal populations in the lab](https://github.com/ahksm/genesis/commit/c186c601677c80e1873d1544c00ea233626240d1)
+Last commit, 16 Dec 2026: [Animals step 2: seasonal populations in the lab](https://github.com/ahksm/genesis/commit/c186c601677c80e1873d1544c00ea233626240d1)
 
 <!-- /live:genesis -->
 
 #### One day of it, right here
 
 <!-- live:game -->
-**You're hungry, and there are three bushes.**<br><sub>Seed 20261231. The berries change every night, and everybody gets the same ones.</sub>
+**You're hungry, and there are three bushes.**<br><sub>Seed 20270101. The berries change every night, and everybody gets the same ones.</sub>
 
 <details name="berries"><summary>Eat the red berries</summary><blockquote>
 
@@ -103,40 +103,31 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 </blockquote></details>
 <details name="berries"><summary>Eat the blue berries</summary><blockquote>
 
-You died on day one.
-
-**Why?** The blue berries ← hunger ← nobody had told you.
-
-The others saw it. They won't touch the blue ones.
-
-</blockquote></details>
-<details name="berries"><summary>Eat the white berries</summary><blockquote>
-
 Bitter, and your stomach hurts till evening. You're alive, and you'll remember this bush.
 
 **Evening. You're thirsty.**
 
-<details name="water-white"><summary>Drink from the puddle, it's right here</summary><blockquote>
+<details name="water-blue"><summary>Drink from the puddle, it's right here</summary><blockquote>
 
 In two days you have a fever, in four you're dead.
 
 **Why?** Dirty water ← thirst ← the river looked too far.
 
 </blockquote></details>
-<details name="water-white"><summary>Walk to the river</summary><blockquote>
+<details name="water-blue"><summary>Walk to the river</summary><blockquote>
 
 It's far, but you drink as much as you want.
 
 **Night. There's a fire on the bank, and people around it.**
 
-<details name="night-white"><summary>Sit down with them</summary><blockquote>
+<details name="night-blue"><summary>Sit down with them</summary><blockquote>
 
 They move over. In the morning a child follows you to the red bush and picks the same berries as you.
 
 You lived a day and somebody learned from it. The real one goes on from here: [ahksm/genesis](https://github.com/ahksm/genesis).
 
 </blockquote></details>
-<details name="night-white"><summary>Sleep on your own</summary><blockquote>
+<details name="night-blue"><summary>Sleep on your own</summary><blockquote>
 
 It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody else knows it.
 
@@ -145,9 +136,18 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 </blockquote></details>
 
 </blockquote></details>
+<details name="berries"><summary>Eat the white berries</summary><blockquote>
+
+You died on day one.
+
+**Why?** The white berries ← hunger ← nobody had told you.
+
+The others saw it. They won't touch the white ones.
+
+</blockquote></details>
 <details name="berries"><summary>Don't eat, watch the others first</summary><blockquote>
 
-Look at the picture above: somebody ate the blue ones. Now you know, and it cost you nothing.
+Look at the picture above: somebody ate the white ones. Now you know, and it cost you nothing.
 
 **Evening. You're thirsty.**
 
@@ -219,7 +219,7 @@ It gets cold before dawn, but you wake up. Nobody saw what you know, so nobody e
 
 <!-- live:music -->
 
-**Jukebox today:** Palladio, Escala. 122 tracks in the playlist, 6 h 50 min.
+**Jukebox today:** Skyfall, Adelaide. 122 tracks in the playlist, 6 h 50 min.
 
 <!-- /live:music -->
 
@@ -244,9 +244,9 @@ Beat a record at [akasymov.com](https://akasymov.com), and tomorrow your result 
 
 <!-- live:saves -->
 
-- [genesis](https://github.com/ahksm/genesis): the simulation in the cave. Rust, 16 Dec.
-- [invitation](https://github.com/ahksm/invitation): InviteBloom, the whole platform. TypeScript, 22 Oct.
-- [Renamer](https://github.com/ahksm/Renamer): a Telegram bot that renames files and really converts them. Python, 15 Apr.
+- [genesis](https://github.com/ahksm/genesis): the simulation in the cave. Rust, 16 Dec 2026.
+- [invitation](https://github.com/ahksm/invitation): InviteBloom, the whole platform. TypeScript, 22 Oct 2026.
+- [Renamer](https://github.com/ahksm/Renamer): a Telegram bot that renames files and really converts them. Python, 15 Apr 2026.
 - [Grinch-Bot](https://github.com/ahksm/Grinch-Bot): a quest for one Secret Santa present. You prove every task with a photo or a video. JavaScript, 21 Dec 2025.
 - [vue-cinema](https://github.com/ahksm/vue-cinema): my first landing site, 2022. It stays. CSS, 8 Jul 2022.
 
